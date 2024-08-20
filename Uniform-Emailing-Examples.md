@@ -134,3 +134,77 @@ Edgehill Building Control;
 ^MA,SENDMODE=MANUAL;
 ^ES;
 
+## BC Consultee
+
+^XS,AGTNAME.BCCASE;^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL;
+^MA,RESET;
+^MA,TO=^ND,CONTADD. BCAGCONTACT;;^ES;^ES;
+^MA,FROM=buildingcontrol@edgehill.gov.uk;
+^MA,SUBJECT= Building Control Application;
+^MA,BODY=Please find attached letter;
+^MA,SENDMODE=AUTO;
+^ES;
+
+
+^CS,AGTNAME.BCCASE;^RS,BCAPCONTACT;^CS,BCCONTYPE.BCCONTACT,E,EMAIL;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.BCCONTACT;;^ES;^ES;
+^MA,FROM= buildingcontrol@edgehill.gov.uk;
+^MA,SUBJECT=Building Control Application;
+^MA,BODY=Please find attached letter;
+^MA,SENDMODE=AUTO;
+^ES;
+
+## Licensing Consultee Email Command
+
+^MA,RESET;
+^MA,TO=^ND,LICONCODE_AE.LICONSULT;;
+^MA,FROM=licensing_team@edgehill.gov.uk;
+^MA,SUBJECT=New Premises Licence Application Received;
+^MA,BODY=Please see attached regarding a new licence application/notification
+
+All future communications to yourselves will be by email. Please inform us of any changes to your email address.
+
+Regards
+
+Local Authority Licensing Department.;
+
+^MA,SENDMODE=AUTO;
+
+
+## SRCUSTOMER – Email Complainant 
+
+
+^MA,RESET;
+^RS,SRCONTACT;^CS,SRCONTTYPE.SRCONTACT,E,EMAIL;
+^MA,TO=^ND,CONTADDR.SRCONTACT; ;
+^MA,FROM=safety@edgehill.gov.uk;
+^MA,SUBJECT=^ND,REFVAL.SRREC;;
+^MA,BODY= Regarding ^ND,REFVAL.SRREC;, please see the attached document;
+^MA,SENDMODE=AUTO;
+^ES;^ES;
+
+## EN Complainant
+
+^MA,RESET;
+^RS,ENCMPLCONT;^CS,ENCONTYPE.ENCMPLCONT,E,EMAIL;
+^MA,TO=^ND,CONTADD.ENCMPLCONT;;
+^MA,FROM=devcontrol@edgehill.gov.uk;
+^MA,BCC=planenforcement@edgehill.gov.uk;
+^MA,SUBJECT= Edgehill DC Planning Enforcement - ^ND,REFVAL.ENCASE;;
+
+^MA,BODY=Dear complainant, 
+
+Following receipt of your enquiry, please read the attached correspondence for ^ND,REFVAL.ENCASE; at 
+
+^IL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE; ^NL,ADDRESS.ENCASE;
+
+Kind Regards
+
+Development Management
+Edgehill District Council;
+
+^MA,SENDMODE=MANUAL;
+^ES;^ES;
+
+
