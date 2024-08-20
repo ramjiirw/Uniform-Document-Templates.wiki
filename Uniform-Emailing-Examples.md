@@ -55,6 +55,82 @@ For more information about planning at Edgehill District Council please see our 
 ^MA,CONVERT=PDF;
 ^MA,SENDMODE=AUTO;
 
+## DC Parish
+
+^RS,DCPARISH;^MA,TO=^ND,PARISH_PC!EMAIL.DCPARISH;;
+^ES;
+^MA,FROM=devcontrol@edgehill.gov.uk;
+^MA,SUBJECT=Parish Consultation for ^ND,REFVAL.DCAPPL;;
+^MA,BODY=Please read attached letter for ^ND,REFVAL.DCAPPL;
+
+Site Address:
+
+^IL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL;
+
+Kind Regards
+
+Development Management
+Edgehill District Council;
+
+^MA,SENDMODE=AUTO;
+
+## AP Neighbours
+
+^RS,APNHBCONT;^CS,APCONTTYPE.APNHBCONT,E,EMAIL;
+^MA,TO=^ND,CONTADD.APNHBCONT;;
+^MA,BCC=planning.admin@edgehill.gov.uk;
+^MA,FROM=devcontrol@edgehill.gov.uk;
+^MA,SUBJECT= Edgehill DC Planning Appeal received - ^ND,REFVAL.APCASE;; 
+^MA,BODY=Dear Sir / Madam
+ 
+A Planning appeal at ^IL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; ^NL,ADDRESS.APCASE; has been received. 
+ 
+Please read the attached letter.
+ 
+Kind Regards
+ 
+Development Management
+Edgehill District Council;
+ 
+^MA,SENDMODE=AUTO;
+^ES;^ES;
+
+## BC Applicant AND Agent
+
+^XS,AGTNAME.BCCASE;^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.BCAGCONTACT;^ES;^ES;;
+^MA,CC=^RS,BCAPPCONTACT;^CS,BCCONTYPE.BCAPPCONTACT,E,EMAIL;^ND,CONTADD.BCAPPCONTACT;^ES;^ES;;
+^MA,FROM=building.control@Edgehill.gov.uk;;
+^MA,SUBJECT=Building Control Application - ^ND,REFVAL.BCCASE;;
+^MA,BODY=
+Dear ^XS,AGTNAME.BCCASE;^ND,AGTNAME.BCCASE;^ES;^CS,AGTNAME.BCCASE;^ND,APPNAME.BCCASE;^ES;
+
+RE: ^IL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE;
+
+Please see attached letter for your attention.
 
 
+Regards
+
+Edgehill Building Control;
+^MA,SENDMODE=MANUAL;
+^ES;
+ ^CS,AGTNAME.BCCASE;^RS,BCAPPCONTACT;^CS,BCCONTYPE.BCAPPCONTACT,E,EMAIL;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.BCAPPCONTACT;^ES;^ES;;
+^MA,FROM=building.control@Edgehill.gov.uk;;
+^MA,SUBJECT= Building Control Application - ^ND,REFVAL.BCCASE;;
+^MA,BODY=
+Dear ^XS,AGTNAME.BCCASE;^ND,AGTNAME.BCCASE;^ES;^CS,AGTNAME.BCCASE;^ND,APPNAME.BCCASE;^ES;
+RE: ^IL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE; ^NL,ADDRESS.BCCASE;
+
+Please see attached letter for your attention.
+
+
+Regards
+
+Edgehill Building Control;
+^MA,SENDMODE=MANUAL;
+^ES;
 
