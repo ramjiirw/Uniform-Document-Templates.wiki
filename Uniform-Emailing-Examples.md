@@ -26,6 +26,9 @@
 
 [This statement is always going to send an email to the applicant, but the conditional statement states that there must be an applicant and an agent, then the agents email will be used. If there is an applicant and an agent and the agent does not have an email address, it will be sent to the applicant only.]
 
+![image](https://github.com/user-attachments/assets/89b22981-eba6-4c4c-9ac9-5bd283173aaa)
+
+
 ^XS,AGTNAME.DCAPPL;^XS,APPNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL;^MA,TO=^ND,CONTADD.DCAGNTCON;;^ES;
 ^ES;^ES;^ES;^RS,DCCONTACT;^CS,DCCONTTYPE.DCCONTACT,E,EMAIL;^MA,TO=^ND,CONTADD.DCCONTACT;;^ES; ^ES;
 ^MA,FROM=developmentcontrol@AUTHORITYNAME.gov.uk; 
