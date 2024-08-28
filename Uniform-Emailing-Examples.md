@@ -181,6 +181,9 @@ Edgehill Building Control;
 
 ## Licensing Consultee Email Command
 
+![image](https://github.com/user-attachments/assets/a0826e53-5f14-48ed-9a14-d5c9af18b6ac)
+
+
 ^MA,RESET;
 ^MA,TO=^ND,LICONCODE_AE.LICONSULT;;
 ^MA,FROM=licensing_team@edgehill.gov.uk;
@@ -198,6 +201,8 @@ Local Authority Licensing Department.;
 
 ## SRCUSTOMER – Email Complainant 
 
+![image](https://github.com/user-attachments/assets/e5704c99-f95b-4444-bfda-7a8970df2969)
+
 
 ^MA,RESET;
 ^RS,SRCONTACT;^CS,SRCONTTYPE.SRCONTACT,E,EMAIL;
@@ -209,6 +214,9 @@ Local Authority Licensing Department.;
 ^ES;^ES;
 
 ## EN Complainant
+
+![image](https://github.com/user-attachments/assets/32c5440d-7ec9-4354-a43b-e40e548225cb)
+
 
 ^MA,RESET;
 ^RS,ENCMPLCONT;^CS,ENCONTYPE.ENCMPLCONT,E,EMAIL;
