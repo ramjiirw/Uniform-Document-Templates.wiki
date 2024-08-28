@@ -1,7 +1,8 @@
 ## Site Customisation & Templates
 
-![image](https://github.com/user-attachments/assets/3c94aa80-3819-4c4e-aefb-4f4e34aff60c)
+![image](https://github.com/user-attachments/assets/f9a6c102-e58b-428b-bb50-330e859de23e)
 
+![image](https://github.com/user-attachments/assets/3c94aa80-3819-4c4e-aefb-4f4e34aff60c)
 
 
 
