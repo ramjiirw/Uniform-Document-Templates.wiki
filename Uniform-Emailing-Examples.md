@@ -40,6 +40,9 @@
 
 ## DC Agent – Multiple Email Addresses
 
+![image](https://github.com/user-attachments/assets/fc061492-3d02-4ff9-9105-589c7830529c)
+
+
 ^MA,RESET; 
 ^XS, DCCONCODE_AE.DCCONSULT;
 ^MA,TO=^ND,DCCONCODE_AE.DCCONSULT;;^ES; 
@@ -53,6 +56,9 @@
 
 ## DC Consultees
 
+![image](https://github.com/user-attachments/assets/2d172486-e90b-40e2-8c90-f136d965f372)
+
+
 ^MA,TO=^ND,DCCONCODE_AE.DCCONSULT;; 
 ^MA,FROM=Planning@edgehill.gov.uk;; 
 ^MA,SUBJECT=Planning Application Consultation; 
@@ -63,6 +69,9 @@ For more information about planning at Edgehill District Council please see our 
 ^MA,SENDMODE=AUTO;
 
 ## DC Parish
+
+![image](https://github.com/user-attachments/assets/a1f016fc-e5cd-4477-8d67-2b72e0c002a2)
+
 
 ^RS,DCPARISH;^MA,TO=^ND,PARISH_PC!EMAIL.DCPARISH;;
 ^ES;
@@ -82,6 +91,9 @@ Edgehill District Council;
 ^MA,SENDMODE=AUTO;
 
 ## AP Neighbours
+
+![image](https://github.com/user-attachments/assets/38008e6d-2aef-4b49-82b3-4c748f25e280)
+
 
 ^RS,APNHBCONT;^CS,APCONTTYPE.APNHBCONT,E,EMAIL;
 ^MA,TO=^ND,CONTADD.APNHBCONT;;
@@ -142,6 +154,11 @@ Edgehill Building Control;
 ^ES;
 
 ## BC Consultee
+
+![image](https://github.com/user-attachments/assets/bee2e9a7-596e-4368-9fe3-c3953ae8c824)
+![image](https://github.com/user-attachments/assets/2c8d3c7d-73e6-405d-ae92-0ecf7d1b0558)
+
+
 
 ^XS,AGTNAME.BCCASE;^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL;
 ^MA,RESET;
