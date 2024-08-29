@@ -130,6 +130,49 @@ Edgehill District Council;
 ^MA,SENDMODE=AUTO;
 ^ES;^ES;
 
+## BC Agent [CC: applicant] or Applicant
+
+![image](https://github.com/user-attachments/assets/83bc61ac-04e1-4345-8e58-bf73ecbbb1cb)
+![image](https://github.com/user-attachments/assets/26b3cd66-59b2-4eab-a2c6-ed77156b9139)
+
+
+
+^XS,AGTNAME.BCCASE;^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL; 
+^MA,TO=^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL;^ND,CONTADD.BCAGCONTACT;;^ES;^ES;
+^MA,CC=^RS,BCAPPCONTACT;^CS,BCCONTYPE.BCAPPCONTACT,E,EMAIL;^ND,CONTADD.BCAPPCONTACT;^ES;^ES;;
+^MA,FROM=postal.addressing@edgehill.gov.uk;
+^MA,SUBJECT=Building Control Application ^ND,REFVAL.BCCASE;;
+^MA,BODY=Dear Applicant/Agent
+
+
+Please see attached letter for your attention.
+
+
+Regards
+
+Postal Addressing Team;
+^MA,SENDMODE=MANUAL;
+^MA,CONVERT=PDF;
+^ES;^ES;^ES;
+
+^CS,AGTNAME.BCCASE;^RS,BCAPPCONTACT;^CS,BCCONTYPE.BCAPPCONTACT,E,EMAIL; 
+^MA,TO=^RS,BCAPPCONTACT;^CS,BCCONTYPE.BCAPPCONTACT,E,EMAIL;^ND,CONTADD.BCAPPCONTACT;;^ES;^ES;
+^MA,FROM=postal.addressing@edgehill.gov.uk;
+^MA,SUBJECT=Building Control Application ^ND,REFVAL.BCCASE;;
+^MA,BODY=Dear Applicant/Agent
+
+
+Please see attached letter for your attention.
+
+
+Regards
+
+Postal Addressing Team;
+^MA,SENDMODE=MANUAL;
+^MA,CONVERT=PDF;
+^ES;^ES;^ES;
+
+
 ## BC Applicant AND Agent
 
 ![image](https://github.com/user-attachments/assets/9625c739-61e9-49a0-8273-c5d1a9089cd4)
