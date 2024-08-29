@@ -198,6 +198,53 @@ Edgehill Building Control;
 ^MA,SENDMODE=AUTO;
 ^ES;
 
+## Licensing Agent or Applicant 
+
+![image](https://github.com/user-attachments/assets/080d566f-de15-408e-a539-80ee4481e7e9)
+![image](https://github.com/user-attachments/assets/c3a87cdf-1aba-44f1-8e45-8ab8333b8180)
+
+^XS,FULLNAME.LIAGENT;^RS,LIAGTCONT;^CS,LICONTTYPE.LIAGTCONT,E,EMAIL;^XS,CONTADD.LIAGTCONT;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.LIAGTCONT;;
+^MA,BCC=iwoodland@hotmail.com;
+^MA,FROM=licensing@edgehill.gov.uk;
+^MA,SUBJECT=Important Information Regarding ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;;
+^MA,BODY=Please find attached a document for your attention regarding your ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;
+
+Premises:
+^ND,CPTRADEAS.LICASE; ^IL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE;
+
+All future communications to yourselves will be by email. Please inform us of any changes to your email address.
+
+Regards
+
+Edgehill Licensing Department;
+
+^MA,SENDMODE=AUTO;
+^ES;^ES;^ES;^ES;
+
+^CS,FULLNAME.LIAGENT;^RS,LIAPPCONT;^CS,LICONTTYPE.LIAPPCONT,E,EMAIL;^XS,CONTADD.LIAPPCONT;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.LIAPPCONT;;
+^MA,BCC=iwoodland@hotmail.com;
+^MA,FROM=licensing@edgehill..gov.uk;
+^MA,SUBJECT=Important Information Regarding ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;;
+^MA,BODY=Please find attached a document for your attention regarding your ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;
+
+Premises:
+^ND,CPTRADEAS.LICASE; ^IL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE; ^NL,ADDRESS.LICASE;
+
+All future communications to yourselves will be by email. Please inform us of any changes to your email address.
+
+Regards
+
+Edgehill Licensing Department;
+
+^MA,SENDMODE=AUTO;
+^ES;^ES;^ES;^ES;
+
+
+
 ## Licensing Consultee Email Command
 
 ![image](https://github.com/user-attachments/assets/a0826e53-5f14-48ed-9a14-d5c9af18b6ac)
