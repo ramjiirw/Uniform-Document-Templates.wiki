@@ -90,6 +90,22 @@ Edgehill District Council;
 
 ^MA,SENDMODE=AUTO;
 
+## DC Neighbours/Contributors [Consideration>Contributors]
+
+![image](https://github.com/user-attachments/assets/06b5f31f-045b-4274-88a5-a183173da610)
+
+^MA,RESET;
+^RS,DCNHBCONT;^CS,DCCONTTYPE.DCNHBCONT,E,EMAIL;
+^MA,TO=^ND,CONTADD.DCNHBCONT;;^ES;^ES;
+^MA,FROM=^ND,OFFCODE_E.DCAPPL; ;
+^MA,SUBJECT=Representation Acknowledgment Letter from Edgehill Council;
+^MA,BODY=Please see attached letter for Application for: ^ND,PROPOSAL.DCAPPL; ;
+^MA,SENDMODE=AUTO;
+^MA,CONVERT=PDF;
+
+
+
+
 ## AP Neighbours
 
 ![image](https://github.com/user-attachments/assets/38008e6d-2aef-4b49-82b3-4c748f25e280)
