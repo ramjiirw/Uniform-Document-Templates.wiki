@@ -116,6 +116,9 @@ Edgehill District Council;
 
 ## BC Applicant AND Agent
 
+![image](https://github.com/user-attachments/assets/9625c739-61e9-49a0-8273-c5d1a9089cd4)
+
+
 ^XS,AGTNAME.BCCASE;^RS,BCAGCONTACT;^CS,BCCONTYPE.BCAGCONTACT,E,EMAIL;
 ^MA,RESET;
 ^MA,TO=^ND,CONTADD.BCAGCONTACT;^ES;^ES;;
