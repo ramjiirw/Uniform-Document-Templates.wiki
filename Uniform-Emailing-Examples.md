@@ -68,7 +68,7 @@ For more information about planning at Edgehill District Council please see our 
 ^MA,CONVERT=PDF;
 ^MA,SENDMODE=AUTO;
 
-## DC Parish
+## DC Parish [From Reception tab]
 
 ![image](https://github.com/user-attachments/assets/a1f016fc-e5cd-4477-8d67-2b72e0c002a2)
 
