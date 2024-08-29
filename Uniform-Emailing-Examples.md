@@ -200,13 +200,14 @@ Edgehill Building Control;
 
 ## Licensing Agent or Applicant 
 
-![image](https://github.com/user-attachments/assets/080d566f-de15-408e-a539-80ee4481e7e9)
-![image](https://github.com/user-attachments/assets/c3a87cdf-1aba-44f1-8e45-8ab8333b8180)
+![image](https://github.com/user-attachments/assets/108c29ce-be56-48d3-b242-65f4f53a38ae)
+![image](https://github.com/user-attachments/assets/011f0bbb-011d-4620-bcc8-4d1d9d5e98fd)
+
 
 ^XS,FULLNAME.LIAGENT;^RS,LIAGTCONT;^CS,LICONTTYPE.LIAGTCONT,E,EMAIL;^XS,CONTADD.LIAGTCONT;
 ^MA,RESET;
 ^MA,TO=^ND,CONTADD.LIAGTCONT;;
-^MA,BCC=iwoodland@hotmail.com;
+^MA,BCC=ijames@hotmail.com;
 ^MA,FROM=licensing@edgehill.gov.uk;
 ^MA,SUBJECT=Important Information Regarding ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;;
 ^MA,BODY=Please find attached a document for your attention regarding your ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;
@@ -226,7 +227,7 @@ Edgehill Licensing Department;
 ^CS,FULLNAME.LIAGENT;^RS,LIAPPCONT;^CS,LICONTTYPE.LIAPPCONT,E,EMAIL;^XS,CONTADD.LIAPPCONT;
 ^MA,RESET;
 ^MA,TO=^ND,CONTADD.LIAPPCONT;;
-^MA,BCC=iwoodland@hotmail.com;
+^MA,BCC=ijames@hotmail.com;
 ^MA,FROM=licensing@edgehill..gov.uk;
 ^MA,SUBJECT=Important Information Regarding ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;;
 ^MA,BODY=Please find attached a document for your attention regarding your ^ND,LICNTYPE_D.LICASE; - ^ND,REFVAL.LICASE;
@@ -242,6 +243,7 @@ Edgehill Licensing Department;
 
 ^MA,SENDMODE=AUTO;
 ^ES;^ES;^ES;^ES;
+
 
 
 
