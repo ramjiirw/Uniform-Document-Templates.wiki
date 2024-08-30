@@ -5,8 +5,6 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 ![image](https://github.com/user-attachments/assets/8cb42388-4179-4248-87e3-fbfbc42cccee)
 
 
-![image](https://github.com/user-attachments/assets/5be1a40f-56c3-42b6-8af2-21f695edf671)
-
 
 ^XS,AGTNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL; 
 ^MA,RESET; 
