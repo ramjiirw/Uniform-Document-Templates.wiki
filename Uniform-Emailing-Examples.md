@@ -2,8 +2,6 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 
 ## DC Applicant OR Agent
 
-![image](https://github.com/user-attachments/assets/2d495547-a6f8-44b5-8c7e-97e8a69c43d6)
-
 ![image](https://github.com/user-attachments/assets/5be1a40f-56c3-42b6-8af2-21f695edf671)
 
 
