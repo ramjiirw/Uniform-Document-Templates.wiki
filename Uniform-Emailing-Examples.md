@@ -4,8 +4,6 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 
 ![image](https://github.com/user-attachments/assets/8cb42388-4179-4248-87e3-fbfbc42cccee)
 
-
-
 ^XS,AGTNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL; 
 ^MA,RESET; 
 ^MA,TO=^ND,CONTADD.DCAGNTCON;;^ES;^ES; 
@@ -28,7 +26,7 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 
 [This statement is always going to send an email to the applicant, but the conditional statement states that there must be an applicant and an agent, then the agents email will be used. If there is an applicant and an agent and the agent does not have an email address, it will be sent to the applicant only.]
 
-![image](https://github.com/user-attachments/assets/89b22981-eba6-4c4c-9ac9-5bd283173aaa)
+![image](https://github.com/user-attachments/assets/60f3d20e-1016-4081-8844-b9a99bde322f)
 
 
 ^XS,AGTNAME.DCAPPL;^XS,APPNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL;^MA,TO=^ND,CONTADD.DCAGNTCON;;^ES;
