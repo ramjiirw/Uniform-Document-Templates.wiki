@@ -2,9 +2,7 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 
 ## DC Applicant OR Agent
 
-![image](https://github.com/user-attachments/assets/b9cc14df-bfc2-40db-ae2f-e561c6dc0c77)
 ![image](https://github.com/user-attachments/assets/5be1a40f-56c3-42b6-8af2-21f695edf671)
-
 
 
 ^XS,AGTNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL; 
