@@ -2,14 +2,14 @@
 
 The URL will differ from authority to authority - the number at the end of the code determines the size of the QR code in the template
 
-^QR,https://<i></i>planning.edgehill.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=^ND,KEYVAL.DCAPPL;120;
+^QR,https://<i></i>planning.edgehill.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=<b>^ND,KEYVAL.DCAPPL;</b>120;
 
 Or the URL might be like this:
 
-^QR,https://<i></i>publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=^ND,KEYVAL.DCAPPL;&activeTab=summary;120;
+^QR,https://<i></i>publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=**^ND,KEYVAL.DCAPPL;**&activeTab=summary;120; <br>
 
 
-^ND,KEYVAL.DCAPPL; will draw the actual case from Uniform into the PA URL for the QR code
+**NOTE: ^ND,KEYVAL.DCAPPL;** will draw the actual case from Uniform into the PA URL for the QR code
 
 
 
