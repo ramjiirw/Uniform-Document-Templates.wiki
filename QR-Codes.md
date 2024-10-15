@@ -1,3 +1,9 @@
+## QR Codes in Uniform  
+<br>
+
+**^QR,** - This is to be placed at the beginning of the QR coding statement in your Uniform Template  <br><br>
+**120;** - this is placed at the end of the QR statement, and determines the size of the QR code that will be outputted in the document template [you can try different sizes] <br><br>
+
 ## PA Case URL & QR Codes
 
 The URL will differ from authority to authority - the number at the end of the code determines the size of the QR code in the template
