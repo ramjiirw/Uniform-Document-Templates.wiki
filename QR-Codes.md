@@ -1,4 +1,4 @@
-## QR Codes in Uniform  
+## QR Codes in Uniform Templates 
 <br>
 
 **^QR,** - This is to be placed at the beginning of the QR coding statement in your Uniform Template  <br><br>
