@@ -12,10 +12,14 @@ The URL will differ from authority to authority - the number at the end of the c
 
 Or the URL might be like this:
 
-^QR,https://<i></i>publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=**^ND,KEYVAL.DCAPPL;**&activeTab=summary;120; <br>
+^QR,https://<i></i>publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=**^ND,KEYVAL.DCAPPL;**&activeTab=summary;120; <br><br>
 
 
-**NOTE: ^ND,KEYVAL.DCAPPL;** will draw the actual case from Uniform into the PA URL for the QR code
+**NOTE: ^ND,KEYVAL.DCAPPL;** will draw the actual case from Uniform into the PA URL for the QR code  <br>
+
+**For example:** https://<i></i>planning.lichfielddc.gov.uk/online-applications/applicationDetails.do?keyVal=_**SKZRL28JE05C00**_&activeTab=summary  <br>
+
+Would become: https://<i></i>planning.lichfielddc.gov.uk/online-applications/applicationDetails.do?keyVal=_**^ND,KEYVAL.DCAPPL;**_&activeTab=summary  <br><br>
 
 
 
