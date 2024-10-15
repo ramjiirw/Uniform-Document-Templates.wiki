@@ -18,7 +18,7 @@ Or the URL might be like this:
 **NOTE: ^ND,KEYVAL.DCAPPL;** will draw the actual case from Uniform into the PA URL for the QR code  <br>
 
 **For example:**  <br>
-https://<i></i>planning.lichfielddc.gov.uk/online-applications/applicationDetails.do?keyVal=_**SKZRL28JE05C00**_&activeTab=summary  <br>
+https://planning.lichfielddc.gov.uk/online-applications/applicationDetails.do?keyVal=_**SKZRL28JE05C00**_&activeTab=summary  <br>
 
 **Would become:**  <br>
 https://<i></i>planning.lichfielddc.gov.uk/online-applications/applicationDetails.do?keyVal=_**^ND,KEYVAL.DCAPPL;**_&activeTab=summary  <br><br>
