@@ -23,7 +23,7 @@ Or the URL might be like this:
 
 You can use site customisation that has a website in one of the details fields using a conditional statement to pick up the correct field
 
-^QR,^RS,SCSITEDTLS;^CS,SCSDTLTYPE.SCSITEDTLS,E,DCAPIN;^ND,DETAILS.SCSITEDTLS;^ES;^ES; 120;
+^QR,**^RS,SCSITEDTLS;^CS,SCSDTLTYPE.SCSITEDTLS,E,DCAPIN;^ND,DETAILS.SCSITEDTLS;^ES;^ES;** 120;
 
 ![image](https://github.com/user-attachments/assets/27661b87-fd82-498d-a261-1178b3f2f575)
 
