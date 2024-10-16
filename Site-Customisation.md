@@ -20,4 +20,4 @@ CP Manager Text in Field
 ![image](https://github.com/user-attachments/assets/9f3cdb67-eec7-4b2d-8c5a-d3f557fee9aa)
 
 
-^RS,SCSITEDTLS;^CS,SCSDTLTYPE.SCSITEDTLS,E,DCAPIN;^ND,SCSDTLTYPE**_X**.SCSITEDTLS;^ES;^ES;
+^RS,SCSITEDTLS;^CS,SCSDTLTYPE.SCSITEDTLS,E,DCAPIN;^ND,SCSDTLTYPE<b>_X</b>.SCSITEDTLS;^ES;^ES;
