@@ -25,7 +25,9 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 ^MA,SENDMODE=AUTO;
 
 
-^ES;
+^ES;  
+
+
 
 ^CS,AGTNAME.DCAPPL;^RS,DCCONTACT;^CS,DCCONTTYPE.DCCONTACT,E,EMAIL;  <br>
 ^MA,RESET;  <br>
