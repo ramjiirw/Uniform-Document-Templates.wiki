@@ -5,8 +5,25 @@ Email coding must be at the _**end of the document**_ with a blank line above an
 ![image](https://github.com/user-attachments/assets/8cb42388-4179-4248-87e3-fbfbc42cccee)
 
 ^XS,AGTNAME.DCAPPL;^RS,DCAGNTCON;^CS,DCCONTTYPE.DCAGNTCON,E,EMAIL;
+
 ^MA,RESET;
+
 ^MA,TO=^ND,CONTADD.DCAGNTCON;;^ES;^ES;
+
+^MA,FROM=developmentcontrol@edgehill.gov.uk;
+
+^MA,SUBJECT= Edgehill Borough Council - Planning Application ^ND,REFVAL.DCAPPL;;
+
+^MA,BODY=Please find attached letter;
+
+^MA,SENDMODE=AUTO;
+
+^ES;
+
+
+^CS,AGTNAME.DCAPPL;^RS,DCCONTACT;^CS,DCCONTTYPE.DCCONTACT,E,EMAIL;
+^MA,RESET;
+^MA,TO=^ND,CONTADD.DCCONTACT;;^ES;^ES;
 ^MA,FROM=developmentcontrol@edgehill.gov.uk;
 ^MA,SUBJECT= Edgehill Borough Council - Planning Application ^ND,REFVAL.DCAPPL;;
 ^MA,BODY=Please find attached letter;
