@@ -97,6 +97,29 @@ For more information about planning at Edgehill District Council please see our 
 ^MA,SUBJECT=Parish Consultation for ^ND,REFVAL.DCAPPL;;
 ^MA,BODY=Please read attached letter for ^ND,REFVAL.DCAPPL;
 
+## DC Ward [From Reception tab]
+
+^MA,RESET;
+^MA,TP=^RS,DCWARD;^RS,CNWARDCLLR;^XS,HISTORIC.CNWARDCLLR,E,T;
+^RS,CNWCONTACT;^CS,CNCONTTYPE.CNWCONTACT,E,EMAIL;
+^ND,CONTADD.CNWCONTACT;.^ES;^ES;^ES;^ES;
+^MA,FROM=pssdsalesdemo@idoxgroup.com;
+^MA,SUBJECT= Planning Consultation for Ward Councillor - ^ND,REFVAL.DCAPPL;
+^MA,BODY= Planning Consultation
+
+Application Reference: ^ND,REFVAL.DCAPPL;
+Site Address: ^IL,ADDRESS.DCAPPL;
+Proposal: ^ND,PROPOSAL.DCAPPL;
+
+Please see attached pdf document for further details.
+
+Regards  
+Planning Team
+
+;;
+^MA,CONVERT=PDF;
+^MA,SENDMODE=MANUAL;
+
 Site Address:
 
 ^IL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL;
