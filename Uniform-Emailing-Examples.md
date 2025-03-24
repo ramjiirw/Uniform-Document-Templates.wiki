@@ -109,6 +109,9 @@ Edgehill District Council;
 
 ## DC Ward [From Reception tab]
 
+![image](https://github.com/user-attachments/assets/b9fa0e4b-bc25-4d8f-8c91-acbfb9dc92ce)
+
+
 ^MA,RESET;
 ^MA,TP=^RS,DCWARD;^RS,CNWARDCLLR;^XS,HISTORIC.CNWARDCLLR,E,T;
 ^RS,CNWCONTACT;^CS,CNCONTTYPE.CNWCONTACT,E,EMAIL;
