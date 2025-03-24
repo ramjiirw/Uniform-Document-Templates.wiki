@@ -96,6 +96,16 @@ For more information about planning at Edgehill District Council please see our 
 ^MA,FROM=devcontrol@edgehill.gov.uk;
 ^MA,SUBJECT=Parish Consultation for ^ND,REFVAL.DCAPPL;;
 ^MA,BODY=Please read attached letter for ^ND,REFVAL.DCAPPL;
+Site Address:
+
+^IL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL;
+
+Kind Regards
+
+Development Management
+Edgehill District Council;
+
+^MA,SENDMODE=AUTO;
 
 ## DC Ward [From Reception tab]
 
@@ -120,16 +130,6 @@ Planning Team
 ^MA,CONVERT=PDF;
 ^MA,SENDMODE=MANUAL;
 
-Site Address:
-
-^IL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL; ^NL,ADDRESS.DCAPPL;
-
-Kind Regards
-
-Development Management
-Edgehill District Council;
-
-^MA,SENDMODE=AUTO;
 
 ## DC Neighbours/Contributors [Consideration>Contributors]
 
