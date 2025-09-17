@@ -147,6 +147,31 @@ Planning Team
 ^MA,SENDMODE=AUTO;
 ^MA,CONVERT=PDF;
 
+## AP Consultees
+
+<img width="589" height="419" alt="image" src="https://github.com/user-attachments/assets/e3ecd1f3-399e-441a-8ccd-95c8098f77a9" />
+
+^XS,APCONCODE_AE.APCONSULT;
+^MA,RESET;
+^MA,TO=^ND,APCONCODE_AE.APCONSULT;;
+^MA,CC=;
+^MA,FROM=planningappeal@edgehill.gov.uk;
+^MA,SUBJECT=Planning Appeal Consultation;
+
+^MA,BODY=Dear Consultee
+
+Please find attached appeal notification regarding the above application.
+
+Yours faithfully
+
+Planning Appeals Team 
+Edgehill Council;
+
+^MA,SENDMODE=AUTO;
+^MA,CONVERT=PDF;
+
+^ES;
+
 
 
 
